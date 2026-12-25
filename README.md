@@ -4,8 +4,8 @@
 
 <p align="center">
   <!-- DOWNLOAD:START -->
-  <b>The first alpha test is almost ready.</b><br>
-  The download will appear right here.
+  <a href="https://github.com/linkzmahboy/Corewyn/releases/latest/download/Corewyn-Setup.exe"><img src="images/download.png" alt="Download Corewyn for Windows" height="56"></a><br>
+  <sub>Version 0.2.0, the official alpha test &nbsp;·&nbsp; Windows 10 or 11 &nbsp;·&nbsp; <a href="../../releases/latest">What's new</a></sub>
   <!-- DOWNLOAD:END -->
 </p>
 
