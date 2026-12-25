@@ -1,1 +1,5 @@
 blank_issues_enabled: false
+contact_links:
+  - name: Report a problem or share an idea on Discord
+    url: https://discord.gg/nSb4dzQCW2
+    about: We read reports on our Discord, not here.

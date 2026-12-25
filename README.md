@@ -14,7 +14,7 @@
   <a href="#play-with-friends">Play with friends</a> &nbsp;·&nbsp;
   <a href="#updates-and-your-worlds">Updates</a> &nbsp;·&nbsp;
   <a href="../../releases">Patch notes</a> &nbsp;·&nbsp;
-  <a href="../../issues/new/choose">Report a problem</a>
+  <a href="https://discord.gg/nSb4dzQCW2"><b>Join our Discord</b></a>
 </p>
 
 ---
@@ -71,7 +71,16 @@ Most updates work in the worlds you already have. When one changes how the surfa
 
 ## Found a problem?
 
-This is an alpha test, so expect rough edges. [Tell us what happened](../../issues/new/choose): what you were doing, what you expected, and a picture if you have one. Ideas are welcome too.
+This is an alpha test, so expect rough edges. **[Tell us on Discord](https://discord.gg/nSb4dzQCW2)**, where you can also share ideas or find people to play with.
+
+It helps to say:
+
+- What you were doing, and what you expected to happen.
+- Which version you have. It's in the bottom corner of the title screen and in the launcher.
+- Whether you were alone, hosting, or in someone else's world.
+- Your graphics card, if something looks wrong or runs badly.
+
+Pictures and videos are great. If the game closed on its own, choose **Open crash reports** in the launcher and send us `crash.log` too.
 
 ---
 
