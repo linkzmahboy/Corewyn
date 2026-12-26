@@ -36,7 +36,7 @@ Corewyn is a survival game set in a sealed world with nobody left in it. Explore
   </tr>
   <tr>
     <td valign="top"><b>Danger below</b><br>Each layer holds better ore and worse company. Build a portal, take on its dungeon and beat the boss for gear you cannot craft.</td>
-    <td valign="top"><b>Build it your way</b><br>Chisel blocks into any shape, save your builds as blueprints, hang banners and paint your own pictures for the walls.</td>
+    <td valign="top"><b>Build it your way</b><br>Chisel blocks into any shape, fit windows to your walls, hang banners and paint your own pictures for the walls.</td>
   </tr>
 </table>
 
@@ -57,9 +57,9 @@ Corewyn is a survival game set in a sealed world with nobody left in it. Explore
 
 ## Play with friends
 
-**On the same network:** the host opens a world, presses Esc and chooses **Open to LAN**. Everyone else finds it under **Multiplayer**.
+**On the same network:** the host opens a world, presses Esc and turns on **Open to LAN** in the Multiplayer panel. Everyone else opens **Multiplayer** on the title screen and picks **LAN**.
 
-**Over the internet:** everyone signs in to Steam and starts Corewyn. The host opens a world, presses Esc and turns **Multiplayer** on. Friends join from **Multiplayer** on the title screen. Steam shows the game as *Spacewar* during testing, and that is normal.
+**Over the internet:** everyone signs in to Steam and starts Corewyn. The host turns on **Steam friends**, either while creating the world or later in the Multiplayer panel of the pause menu. Friends join from **Multiplayer** on the title screen. Steam shows the game as *Spacewar* during testing, and that is normal.
 
 Everyone needs the same version. The launcher takes care of that.
 
