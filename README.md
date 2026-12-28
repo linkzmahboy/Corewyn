@@ -188,7 +188,7 @@ You can change the font and make the menus bigger. There are three colorblind mo
 | **System** | Windows 10 or 11, 64-bit |
 | **Memory** | 16 GB |
 | **Graphics** | A graphics card with an up-to-date driver that supports Vulkan 1.3 |
-| **Disk** | About 2 GB, plus room for your worlds. An SSD is best |
+| **Disk** | 20 GB free, on an SSD if you can. The game takes about 2 GB. A new world is usually under 1 GB and grows as you explore, so a world you travel far in can take much more |
 
 ## Play with friends
 
